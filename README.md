@@ -1,2 +1,2 @@
-# Exercise
+# Exercism
 Using exercism to learn new languages.....
